@@ -1,0 +1,68 @@
+# Dependencies
+node_modules/
+/.pnp
+.pnp.js
+
+# Testing
+/coverage
+
+# Production build
+/build
+
+# Misc
+.DS_Store
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+
+.venv/
+
+# Trained model files (large binary)
+backend/models/*.pth
+backend/models/*.pt
+backend/models/*.h5
+backend/models/*.onnx
+*.pth
+*.pt
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dataset
+/data/
+
+# Generated training/evaluation outputs (checkpoints, logs, metrics, plots)
+/results/
+.taste-skill
+brag-output
+docs
+# taste-skill screenshots of the website
+frontend/shots/
+
+# impeccable design hook: keep the shared config, not its cache
+.impeccable/hook.cache.json
+.impeccable/config.local.json
